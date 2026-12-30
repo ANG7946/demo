@@ -1,22 +1,48 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>探究動畫：開場影片</title>
+<title>聽說，有一顆星球……</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="互動動畫，點開就能看，請打開聲音。">
-<meta property="og:title" content="探究動畫：開場影片"><meta property="og:description" content="互動動畫，點開就能看，請打開聲音。"><meta property="og:url" content="https://ang7946.github.io/demo/"><meta property="og:image" content="https://ang7946.github.io/demo/origin/cover.jpg">
+<meta name="description" content="四位皮倫特星人為什麼會來到地球？約 3 分鐘，請打開聲音。">
+<meta property="og:title" content="聽說，有一顆星球……"><meta property="og:description" content="四位皮倫特星人為什麼會來到地球？約 3 分鐘，請打開聲音。"><meta property="og:url" content="https://ang7946.github.io/demo/"><meta property="og:image" content="https://ang7946.github.io/demo/origin/cover.jpg">
 <style>
 *{box-sizing:border-box;margin:0}
-body{min-height:100vh;background:#2a2038;color:#fff;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;padding:clamp(28px,6vw,72px) clamp(16px,5vw,64px)}
-main{max-width:680px;margin:auto}
-h1{font-size:clamp(26px,4.6vw,42px);line-height:1.3;text-wrap:balance}
-main>p{margin-top:8px;font-size:17px;line-height:1.7;color:#d8cfe6}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:32px}
-.c{display:block;color:inherit;text-decoration:none;background:#3b2f4e;border-radius:16px;overflow:hidden}
-a.c:hover{background:#4a3b61}a.c:focus-visible{outline:3px solid #f6c667;outline-offset:3px}
-.p{aspect-ratio:16/9;display:grid;place-items:center;background:#33283f;font-size:19px;color:#c9bedb}
-.p img{width:100%;height:100%;object-fit:cover;display:block}
-.t{padding:18px 20px 22px}.t h2{font-size:23px;line-height:1.4;margin-top:2px}.t p{font-size:16px;margin-top:6px;color:#d8cfe6}
-</style></head><body><main><h1>四個外星人為什麼來到地球？</h1><p>互動動畫，點開就能看，請打開聲音。</p>
-<div class="g">
-<a class="c" href="origin/"><div class="p"><img src="origin/cover.jpg" alt=""></div><div class="t"><h2>聽說，有一顆星球……</h2><p>約 3 分鐘</p></div></a>
-</div></main></body></html>
+:root{--v:86px;--w:min(84vw,calc((100svh - 262px)*16/9),1280px);--h:calc(var(--w)*9/16)}
+body{min-height:100svh;background:radial-gradient(ellipse 70% 60% at 50% 42%,#4a2230,#1c0b12 75%);color:#fff;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;overflow-x:hidden}
+main{display:flex;flex-direction:column;align-items:center}
+/* 布幕：開場從中間往兩邊拉開 */
+.c{position:fixed;top:0;bottom:0;width:calc((100vw - var(--w))/2 - 12px);z-index:3;background:linear-gradient(90deg,#5d1222,#9c2a3f 38%,#b63a50 52%,#8c1f33 74%,#5d1222) 0 0/12.5% 100%;box-shadow:0 0 34px #0008}
+.l{left:0;animation:o 2.2s .35s cubic-bezier(.6,0,.25,1) backwards}.r{right:0;animation:o 2.2s .35s cubic-bezier(.6,0,.25,1) backwards}
+@keyframes o{from{width:50.5vw}}
+.v{position:fixed;top:0;left:0;right:0;height:var(--v);z-index:4;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2286%22%20viewBox%3D%220%200%20150%2086%22%3E%3Cpath%20d%3D%22M0%200H150V44Q75%20112%200%2044Z%22%20fill%3D%22%238c1f33%22/%3E%3Cpath%20d%3D%22M0%200H150V34Q75%2098%200%2034Z%22%20fill%3D%22%23a32a40%22/%3E%3Cpath%20d%3D%22M0%200H18Q14%2026%200%2034ZM150%200H132Q136%2026%20150%2034Z%22%20fill%3D%22%23741729%22/%3E%3Cpath%20d%3D%22M52%200Q50%2040%2075%2066Q100%2040%2098%200Z%22%20fill%3D%22%23b13549%22/%3E%3Cpath%20d%3D%22M0%2044Q75%20112%20150%2044%22%20fill%3D%22none%22%20stroke%3D%22%23e8b65a%22%20stroke-width%3D%225%22/%3E%3C/svg%3E") 50% 0/150px 100% repeat-x;filter:drop-shadow(0 6px 10px #0007)}
+/* 片名看板 */
+h1{position:relative;z-index:5;margin-top:20px;padding:12px 34px;font-size:clamp(20px,2.5vw,30px);line-height:1.3;color:#4a1a26;background:#fff3d6;border:5px dotted #f0b64a;outline:5px solid #6a1628;border-radius:12px;text-align:center}
+#f{position:relative;z-index:2;margin-top:24px;width:var(--w);height:var(--h);overflow:hidden;background:#1d1528;border-radius:6px;box-shadow:0 0 0 8px #120609,0 0 90px 10px #b9a2e055}
+#f iframe{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0}
+.b{position:relative;z-index:6;display:flex;justify-content:center;align-items:center;gap:20px;margin-top:20px;padding:0 16px}
+.b p{font-size:16px;line-height:1.5;color:#f3dfd2}
+button{font:inherit;font-weight:700;font-size:17px;min-height:46px;padding:8px 24px;border:0;border-radius:999px;background:#f6c667;color:#3a1620;cursor:pointer;white-space:nowrap}
+button:hover{background:#ffd98a}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* 座椅：後排暗、前排亮 */
+.s{position:fixed;left:0;right:0;bottom:0;height:78px;z-index:5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%237d2434%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%238f2d3e%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%2333131b%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%2333131b%22/%3E%3C/svg%3E") 50% 24px/104px 110px repeat-x,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%23431722%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%234d1b28%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%231f0b11%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%231f0b11%22/%3E%3C/svg%3E") calc(50% + 52px) 0/104px 110px repeat-x}
+#x{display:none;position:absolute;left:14px;top:14px;min-height:42px;padding:6px 16px;font-size:15px;font-weight:500;background:rgba(40,32,50,.8);color:#fff}
+#x:hover{background:#4a3b61}
+#f.full{position:fixed;inset:0;width:100%;height:100%;margin:0;border-radius:0;box-shadow:none;z-index:9}
+#f.full iframe{width:100%;height:100%;transform:none!important}#f.full #x{display:block}
+@media(max-width:700px){:root{--v:62px;--w:calc(100vw - 44px);--h:min(calc(100svh - 270px),600px)}#f iframe{width:100%;height:100%;transform:none!important}.v{background-size:108px 100%}h1{margin-top:14px;padding:9px 22px}.c{background-size:50% 100%;width:14px}.s{height:58px;background-size:78px 83px,78px 83px;background-position:50% 18px,calc(50% + 39px) 0}.b{gap:14px;margin-top:18px}}
+/* 手機橫放：高度不夠，只留布幕 */
+@media(max-height:500px) and (min-width:500px){:root{--w:min(84vw,calc((100svh - 76px)*16/9));--h:calc(var(--w)*9/16)}.v,.s,h1{display:none}#f{margin-top:12px}#f iframe{width:1280px;height:720px;transform:scale(var(--k))!important}#f.full iframe{width:100%;height:100%;transform:none!important}.b{margin-top:10px}.c{width:calc((100vw - var(--w))/2 - 12px)}}
+@media(prefers-reduced-motion:reduce){.c{animation:none}}
+</style></head><body><div class="c l"></div><div class="c r"></div><div class="v"></div><main><h1>聽說，有一顆星球……</h1>
+<div id="f"><iframe src="origin/" title="聽說，有一顆星球……" allow="autoplay; fullscreen"></iframe><button id="x" type="button">離開全螢幕</button></div>
+<div class="b"><p>約 3 分鐘，請打開聲音。</p><button id="go" type="button">全螢幕</button></div></main><div class="s"></div>
+<script>
+{const f=document.getElementById('f'),v=f.querySelector('iframe'),go=document.getElementById('go'),x=document.getElementById('x');
+// 影片固定用 1280×720 排版，再縮放到框的大小；手機用框的實際大小
+const fit=()=>{const k=f.clientWidth/1280;v.style.transform='scale('+k+')';v.style.setProperty('--k',k)};
+const set=o=>{f.classList.toggle('full',o);document.body.style.overflow=o?'hidden':'';fit();v.focus()};
+new ResizeObserver(fit).observe(f);fit();
+// iPhone 不支援網頁元素的全螢幕，改成鋪滿整個瀏覽器畫面
+go.addEventListener('click',()=>{set(true);const r=f.requestFullscreen||f.webkitRequestFullscreen;if(r)try{r.call(f)?.catch?.(()=>{})}catch(e){}});
+x.addEventListener('click',()=>{set(false);if(document.fullscreenElement)document.exitFullscreen();else if(document.webkitFullscreenElement)document.webkitExitFullscreen()});
+for(const e of['fullscreenchange','webkitfullscreenchange'])document.addEventListener(e,()=>{if(!document.fullscreenElement&&!document.webkitFullscreenElement)set(false)});}
+</script></body></html>
