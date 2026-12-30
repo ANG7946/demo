@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#5d1222">
+<meta name="theme-color" content="#3a0711">
 <title>聽說，有一顆星球……</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="四位皮倫特星人為什麼會來到地球？約 3 分鐘，請打開聲音。">
@@ -11,28 +11,31 @@ html{background:#1c0b12}
 :root{--v:86px;--w:min(84vw,calc((100svh - 262px)*16/9),1280px);--h:calc(var(--w)*9/16)}
 body{min-height:100svh;background:radial-gradient(ellipse 70% 60% at 50% 42%,#4a2230,#1c0b12 75%);color:#fff;font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;overflow-x:hidden}
 main{display:flex;flex-direction:column;align-items:center}
-/* 布幕：開場從中間往兩邊拉開 */
-.c{position:fixed;top:0;bottom:0;width:calc((100vw - var(--w))/2 - 12px);z-index:3;background:linear-gradient(90deg,#5d1222,#9c2a3f 38%,#b63a50 52%,#8c1f33 74%,#5d1222) 0 0/12.5% 100%;box-shadow:0 0 34px #0008}
+/* 布幕：開場從中間往兩邊拉開；--k 是一組皺褶的寬度，拉開時布往外滑，皺褶不會被壓扁或拉平 */
+.c{--k:clamp(66px,11vw,176px);position:fixed;top:0;bottom:0;width:calc((100vw - var(--w))/2 - 12px);z-index:3;background:linear-gradient(#0009,#0000 26%,#0000 62%,#0008),linear-gradient(90deg,#22040a 0.0%,#3a0711 3.8%,#6a0f1d 11.4%,#92192b 17.5%,#74121f 22.0%,#4a0a15 29.6%,#2c050d 35.3%,#22040a 38.0%,#22040a 38.0%,#3a0711 40.6%,#6a0f1d 45.8%,#7f1525 50.0%,#74121f 53.1%,#4a0a15 58.3%,#2c050d 62.2%,#22040a 64.0%,#22040a 64.0%,#3a0711 67.6%,#6a0f1d 74.8%,#8b1829 80.6%,#74121f 84.9%,#4a0a15 92.1%,#2c050d 97.5%,#22040a 100.0%) 0 0/var(--k) 100%;box-shadow:0 0 34px #000a}
+.l{background-position:0 0,100% 0}.r{background-position:0 0,0 0}
+.l::after,.r::after{content:"";position:absolute;top:0;bottom:0;width:min(26px,60%);background:linear-gradient(90deg,#0000,#0009)}.l::after{right:0}.r::after{left:0;transform:scaleX(-1)}
 .l{left:0;animation:o 2.2s .35s cubic-bezier(.6,0,.25,1) backwards}.r{right:0;animation:o 2.2s .35s cubic-bezier(.6,0,.25,1) backwards}
 @keyframes o{from{width:50.5vw}}
-.v{position:fixed;top:0;left:0;right:0;height:var(--v);z-index:4;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2286%22%20viewBox%3D%220%200%20150%2086%22%3E%3Cpath%20d%3D%22M0%200H150V44Q75%20112%200%2044Z%22%20fill%3D%22%238c1f33%22/%3E%3Cpath%20d%3D%22M0%200H150V34Q75%2098%200%2034Z%22%20fill%3D%22%23a32a40%22/%3E%3Cpath%20d%3D%22M0%200H18Q14%2026%200%2034ZM150%200H132Q136%2026%20150%2034Z%22%20fill%3D%22%23741729%22/%3E%3Cpath%20d%3D%22M52%200Q50%2040%2075%2066Q100%2040%2098%200Z%22%20fill%3D%22%23b13549%22/%3E%3Cpath%20d%3D%22M0%2044Q75%20112%20150%2044%22%20fill%3D%22none%22%20stroke%3D%22%23e8b65a%22%20stroke-width%3D%225%22/%3E%3C/svg%3E") 50% 0/150px 100% repeat-x;filter:drop-shadow(0 6px 10px #0007)}
+.v{position:fixed;top:0;left:0;right:0;height:var(--v);z-index:4;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22150%22%20height%3D%2286%22%20viewBox%3D%220%200%20150%2086%22%3E%3Cpath%20d%3D%22M0%200H150V44Q75%20112%200%2044Z%22%20fill%3D%22%235e0d1a%22/%3E%3Cpath%20d%3D%22M0%200H150V34Q75%2098%200%2034Z%22%20fill%3D%22%23741220%22/%3E%3Cpath%20d%3D%22M0%200H18Q14%2026%200%2034ZM150%200H132Q136%2026%20150%2034Z%22%20fill%3D%22%233f0711%22/%3E%3Cpath%20d%3D%22M52%200Q50%2040%2075%2066Q100%2040%2098%200Z%22%20fill%3D%22%238a1a2b%22/%3E%3Cpath%20d%3D%22M0%2044Q75%20112%20150%2044%22%20fill%3D%22none%22%20stroke%3D%22%23d9a441%22%20stroke-width%3D%225%22/%3E%3C/svg%3E") 50% 0/150px 100% repeat-x;filter:drop-shadow(0 6px 10px #0007)}
 /* 片名看板 */
-h1{position:relative;z-index:5;margin-top:20px;padding:12px 34px;font-size:clamp(20px,2.5vw,30px);line-height:1.3;color:#4a1a26;background:#fff3d6;border:5px dotted #f0b64a;outline:5px solid #6a1628;border-radius:12px;text-align:center}
+h1{position:relative;z-index:5;margin-top:20px;padding:12px 34px;font-size:clamp(20px,2.5vw,30px);line-height:1.3;color:#4a1a26;background:#fff3d6;border:5px dotted #f0b64a;outline:5px solid #45070f;border-radius:12px;text-align:center}
 #f{position:relative;z-index:2;margin-top:24px;width:var(--w);height:var(--h);overflow:hidden;background:#1d1528;border-radius:6px;box-shadow:0 0 0 8px #120609,0 0 90px 10px #b9a2e055}
 #f iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
-.b{position:relative;z-index:6;display:flex;justify-content:center;align-items:center;gap:20px;margin-top:20px;padding:0 16px}
+.b{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;gap:20px;margin-top:20px;padding:0 16px}
 .b p{font-size:16px;line-height:1.5;color:#f3dfd2}
 button{font:inherit;font-weight:700;font-size:17px;min-height:46px;padding:8px 24px;border:0;border-radius:999px;background:#f6c667;color:#3a1620;cursor:pointer;white-space:nowrap}
 button:hover{background:#ffd98a}button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* 座椅：後排暗、前排亮 */
-.s{position:fixed;left:0;right:0;bottom:0;height:78px;z-index:5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%237d2434%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%238f2d3e%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%2333131b%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%2333131b%22/%3E%3C/svg%3E") 50% 24px/104px 110px repeat-x,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%23431722%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%234d1b28%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%231f0b11%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%231f0b11%22/%3E%3C/svg%3E") calc(50% + 52px) 0/104px 110px repeat-x}
+.s{position:fixed;left:0;right:0;bottom:0;height:78px;z-index:5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%235a111e%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%236b1826%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%23230a10%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%23230a10%22/%3E%3C/svg%3E") 50% 24px/104px 110px repeat-x,url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22104%22%20height%3D%22110%22%20viewBox%3D%220%200%20104%20110%22%3E%3Cpath%20d%3D%22M10%20110V34Q10%208%2036%208H68Q94%208%2094%2034V110Z%22%20fill%3D%22%23310a13%22/%3E%3Cpath%20d%3D%22M20%20110V38Q20%2018%2038%2018H66Q84%2018%2084%2038V110Z%22%20fill%3D%22%233a0e18%22/%3E%3Crect%20x%3D%22-7%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%23160509%22/%3E%3Crect%20x%3D%2297%22%20y%3D%2252%22%20width%3D%2214%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%23160509%22/%3E%3C/svg%3E") calc(50% + 52px) 0/104px 110px repeat-x}
 #x{display:none;position:absolute;left:14px;top:14px;min-height:42px;padding:6px 16px;font-size:15px;font-weight:500;background:rgba(40,32,50,.8);color:#fff}
 #x:hover{background:#4a3b61}
 #f.full{position:fixed;inset:0;width:100%;height:100%;margin:0;border-radius:0;box-shadow:none;z-index:9}
 #f.full #x{display:block}
 /* 直放（手機、摺疊機、平板）：接近方形的銀幕，四個角色和字幕都放得下 */
 .p{display:none}
-@media(orientation:portrait){:root{--w:calc(100vw - clamp(18px,9vw,90px));--h:min(calc(var(--w)*.94),calc(100svh - 190px))}.c{width:calc((100vw - var(--w))/2);background-size:100% 100%}#go,.k{display:none}.p{display:inline}}
+@media(orientation:portrait){:root{--w:calc(100vw - clamp(18px,9vw,90px));--h:min(calc(var(--w)*.94),calc(100svh - 190px))}.c{width:calc((100vw - var(--w))/2)}}
+@media(orientation:portrait) and (pointer:coarse){#go{display:none}.p{display:inline}}
 @media(orientation:portrait) and (max-width:699px){:root{--v:58px}.v{background-size:102px 100%}h1{margin-top:12px;padding:8px 22px}#f{margin-top:20px;box-shadow:0 0 0 5px #120609,0 0 60px 6px #b9a2e055}.s{height:48px;background-size:70px 74px;background-position:50% 14px,calc(50% + 35px) 0}.b{margin-top:16px}}
 @media(orientation:portrait) and (min-height:680px){main{min-height:calc(100svh - 40px);justify-content:center}h1{position:absolute;top:0}#f{margin-top:20px}}
 /* 橫放而且矮（手機、摺疊機）：留窄窄的布幕，開始以後鋪滿 */
